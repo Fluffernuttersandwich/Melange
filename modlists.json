@@ -19,7 +19,7 @@
     "links": {
       "image": "https://raw.githubusercontent.com/Fluffernuttersandwich/Melange/refs/heads/main/assets/branding/Melange_Gallery_1600x900.jpg",
       "readme": "https://github.com/Fluffernuttersandwich/Melange/blob/main/README.md",
-      "download": "https://authored-files.wabbajack.org/M\u00E9lange.wabbajack_0b02e0f6-354e-451e-81d4-062bb648f341",
+      "download": "https://authored-files.wabbajack.org/M\u00E9lange.wabbajack_4006fca3-d382-40df-b781-0ff52546c3f9",
       "machineURL": "Melange",
       "discordURL": "https://discord.gg/Ay2pVZHE7S",
       "websiteURL": "",
@@ -31,17 +31,17 @@
       }
     },
     "download_metadata": {
-      "Hash": "LFOD/4BkE5g=",
-      "Size": 5304794,
-      "NumberOfArchives": 63,
-      "SizeOfArchives": 502623952,
-      "NumberOfInstalledFiles": 5013,
-      "SizeOfInstalledFiles": 1088240036,
-      "TotalSize": 1590863988
+      "Hash": "bXTTFoI8hxk=",
+      "Size": 5341090,
+      "NumberOfArchives": 70,
+      "SizeOfArchives": 585625607,
+      "NumberOfInstalledFiles": 5314,
+      "SizeOfInstalledFiles": 1210432612,
+      "TotalSize": 1796058219
     },
-    "version": "1.6.0.0",
+    "version": "1.6.0.2",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-12-02T14:55:58.1267391Z",
+    "dateUpdated": "2026-12-13T17:26:24.3918223Z",
     "repositoryName": ""
   }
 ]
